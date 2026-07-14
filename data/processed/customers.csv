@@ -1,0 +1,61 @@
+customer_id,customer_name,city,signup_date
+1,Linda Smith,Seattle,2024-11-10
+2,Jessica Davis,Chicago,2025-03-08
+3,Michael Moore,Los Angeles,2025-01-30
+4,Margaret Johnson,New York,2024-09-24
+5,Susan Davis,Dallas,2025-02-02
+6,Mary Moore,Houston,2025-03-03
+7,Andrew Wilson,Houston,2024-12-24
+8,Donna Rodriguez,Denver,2025-04-11
+9,James Garcia,Seattle,2024-12-18
+10,Nancy Rodriguez,Chicago,2024-10-26
+11,Nancy Brown,Los Angeles,2024-12-07
+12,Michael Lopez,Boston,2024-11-28
+13,Kenneth Rodriguez,Denver,2024-09-12
+14,Sandra Moore,Los Angeles,2025-04-25
+15,Anthony Williams,Dallas,2024-11-15
+16,Michelle Lopez,Austin,2024-10-20
+17,John Johnson,San Jose,2024-10-29
+18,Charles Williams,Boston,2024-10-30
+19,Michael Gonzalez,Phoenix,2024-12-26
+20,Lisa Garcia,Philadelphia,2024-11-30
+21,Susan Rodriguez,Seattle,2025-04-28
+22,John Martin,San Jose,2024-10-14
+23,Andrew Davis,Chicago,2024-12-28
+24,Anthony Rodriguez,Miami,2025-02-11
+25,Emily Davis,San Jose,2024-11-23
+26,Patricia Davis,Boston,2024-09-09
+27,Daniel Gonzalez,Phoenix,2024-09-17
+28,Susan Jackson,Miami,2025-03-03
+29,Daniel Miller,San Jose,2025-01-06
+30,Betty Anderson,Chicago,2024-11-07
+31,David Davis,Seattle,2025-01-22
+32,Andrew Rodriguez,Seattle,2025-01-28
+33,Margaret Jackson,San Antonio,2024-12-02
+34,Joseph Jones,Dallas,2025-01-05
+35,Jennifer Johnson,Boston,2024-09-29
+36,Elizabeth Garcia,Denver,2025-02-22
+37,Margaret Martin,Los Angeles,2024-12-08
+38,Anthony Martin,San Diego,2025-01-14
+39,Thomas Moore,Boston,2025-04-30
+40,James Brown,San Jose,2025-04-15
+41,Andrew Rodriguez,Denver,2025-02-12
+42,Nancy Brown,Phoenix,2024-12-21
+43,William Anderson,New York,2025-03-04
+44,Thomas Taylor,Denver,2024-10-16
+45,Paul Brown,Boston,2025-02-08
+46,Karen Taylor,Austin,2024-10-21
+47,Elizabeth Lopez,Denver,2024-10-12
+48,Andrew Taylor,Miami,2024-09-01
+49,Kenneth Hernandez,San Diego,2024-09-05
+50,Linda Lopez,Miami,2025-04-01
+51,Karen Davis,New York,2024-11-01
+52,Joshua Williams,Los Angeles,2025-03-07
+53,Ashley Williams,Denver,2025-01-15
+54,David Jones,San Jose,2024-12-31
+55,Emily Garcia,Phoenix,2025-01-14
+56,Kenneth Wilson,Houston,2025-04-26
+57,Andrew Miller,Seattle,2024-11-19
+58,Betty Lopez,San Diego,2025-04-19
+59,Kimberly Anderson,Los Angeles,2024-11-03
+60,Joseph Williams,Philadelphia,2024-09-06
